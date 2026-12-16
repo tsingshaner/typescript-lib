@@ -1,3 +1,5 @@
 allowBuilds:
   '@biomejs/biome': true
   simple-git-hooks: true
+minimumReleaseAgeExclude:
+  - '@qingshaner/devtools@2.0.1'

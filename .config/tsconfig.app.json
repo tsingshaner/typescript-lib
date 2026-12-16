@@ -1,14 +1,10 @@
 {
   "compilerOptions": {
-    "lib": ["ES2023", "DOM"],
     "paths": {
       "@/*": ["../src/*"]
     },
-    "resolveJsonModule": true,
-    "rootDir": "..",
-    "target": "ESNext",
-    "types": []
+    "rootDir": ".."
   },
-  "extends": "@qingshaner/devtools/tsconfig/base.json",
+  "extends": "@qingshaner/devtools/tsconfig/web.json",
   "include": ["../src", "../test"]
 }

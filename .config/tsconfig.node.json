@@ -1,10 +1,7 @@
 {
   "compilerOptions": {
-    "lib": ["ESNext"],
-
-    "rootDir": "..",
-    "target": "ESNext"
+    "rootDir": ".."
   },
-  "extends": "@qingshaner/devtools/tsconfig/base.json",
+  "extends": "@qingshaner/devtools/tsconfig/node.json",
   "include": ["../*.config.ts"]
 }

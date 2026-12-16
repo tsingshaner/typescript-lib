@@ -27,7 +27,7 @@
     "check": "biome check . --write",
     "check:cspell": "cspell . --no-summary --no-progress --gitignore",
     "check:knip": "knip",
-    "check:type": "tsc --noEmit",
+    "check:type": "tsc -b",
     "prepare": "simple-git-hooks",
     "test": "vitest run",
     "test:cov": "vitest run --coverage"
